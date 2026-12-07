@@ -1,0 +1,20 @@
+{
+  "name": "datatrove",
+  "package": "datatrove",
+  "version": "1.0.0",
+  "title": "مكتبة datatrove — مكتبة datatrove للغة APL للغة APL",
+  "description": "مكتبة datatrove للغة APL. كلمات عربية للغة APL تلف حزمة datatrove.",
+  "entry": "datatrove_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datatrove"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datatrove"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datatrove"
+}
