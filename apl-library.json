@@ -3,7 +3,7 @@
  "package": "datatrove",
  "version": "1.0.0",
  "title": "مكتبة datatrove للغة APL",
- "description": "مكتبة datatrove للغة APL. كلمات عربية للغة APL تلف حزمة datatrove.",
+ "description": "معالجة بيانات الويب الضخمة وتصفيتها بأسماء عربية: المستندات وأنواع الوسائط.",
  "entry": "datatrove_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
